@@ -53,6 +53,7 @@ document.addEventListener('click', e => {
   if (img) {
     lightbox.querySelector('img').src = img.src;
     lightbox.querySelector('img').alt = img.alt;
+    lightbox.querySelector('img').classList.toggle('pixel', !!img.closest('#project-gamejam'));
     lightbox.classList.add('open');
   } else if (e.target.closest('.lightbox')) {
     lightbox.classList.remove('open');

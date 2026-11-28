@@ -396,3 +396,7 @@ a[data-todo] { opacity: .55; }
   .tl-place::before { content: " · "; }
   .diagram { padding: 10px; }
 }
+
+/* keep pixel art crisp */
+#project-gamejam .shot img { image-rendering: pixelated; object-position: center; }
+.lightbox img.pixel { image-rendering: pixelated; width: min(1200px, 92vw); }
