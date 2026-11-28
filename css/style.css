@@ -402,3 +402,6 @@ h1, h2, h3, h4, h5 { line-height: 1.25; margin: 0 0 .5em; color: #fff; }
 
 #project-gamejam .evidence-grid { grid-template-columns: repeat(3, 1fr); }
 @media (max-width: 720px) { #project-gamejam .evidence-grid { grid-template-columns: 1fr; } }
+
+.shot.wide { margin-bottom: 28px; }
+.shot.wide img { aspect-ratio: auto; }
