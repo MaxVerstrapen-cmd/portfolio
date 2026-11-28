@@ -278,7 +278,6 @@ h1, h2, h3, h4, h5 { line-height: 1.25; margin: 0 0 .5em; color: #fff; }
 .result-label { font-size: .85rem; color: var(--text-dim); margin: 6px 0 0; }
 .project-side h5 { font-size: .75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--text-faint); margin-bottom: 10px; }
 .project-side .tags { margin-bottom: 8px; }
-a[data-todo] { opacity: .55; }
 
 .evidence { margin-top: 36px; padding-top: 30px; border-top: 1px dashed var(--border); }
 .evidence > h4 { font-family: var(--mono); font-size: .9rem; color: var(--accent); text-transform: uppercase; letter-spacing: .08em; }
@@ -328,7 +327,7 @@ a[data-todo] { opacity: .55; }
 
 /* ---------------- CONTACT ---------------- */
 .contact-lead { color: var(--text-dim); font-size: 1.1rem; max-width: 640px; margin: 0 0 32px; }
-.contact-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.contact-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; max-width: 760px; }
 .contact-card {
   display: flex; flex-direction: column; gap: 4px; padding: 26px;
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
@@ -400,3 +399,6 @@ a[data-todo] { opacity: .55; }
 /* keep pixel art crisp */
 #project-gamejam .shot img { image-rendering: pixelated; object-position: center; }
 .lightbox img.pixel { image-rendering: pixelated; width: min(1200px, 92vw); }
+
+#project-gamejam .evidence-grid { grid-template-columns: repeat(3, 1fr); }
+@media (max-width: 720px) { #project-gamejam .evidence-grid { grid-template-columns: 1fr; } }
