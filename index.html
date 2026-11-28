@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Matthew Dunphy | IT &amp; Systems Portfolio</title>
+  <meta name="description" content="Portfolio of Matthew Dunphy, Computer Systems Technology student at Saskatchewan Polytechnic focused on networking, servers, and Healthcare IT." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b1220'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%2334d399' font-family='monospace'>&gt;_</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a href="#top" class="brand"><span class="prompt">&gt;_</span> matthew<span class="accent">.dunphy</span></a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact" class="nav-cta">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <p class="eyebrow">Computer Systems Technology Student</p>
+          <h1>Matthew Dunphy</h1>
+          <p class="hero-role">IT Support &middot; Networking &middot; Systems Administration</p>
+          <p class="hero-lead">
+            Based in Prince Albert, SK. Finishing my Computer Systems Technology diploma at
+            Saskatchewan Polytechnic, with a plan to specialize in <strong>Healthcare IT</strong>.
+          </p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-ghost">Get in Touch</a>
+          </div>
+        </div>
+
+        <div class="terminal" aria-label="Quick facts">
+          <div class="terminal-bar">
+            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+            <span class="terminal-title">matthew@homelab: ~</span>
+          </div>
+          <pre class="terminal-body"><code><span class="t-prompt">$</span> whoami
+<span class="t-out">matthew-dunphy</span>
+<span class="t-prompt">$</span> cat profile.txt
+<span class="t-key">program </span>  Computer Systems Technology
+<span class="t-key">school  </span>  Saskatchewan Polytechnic
+<span class="t-key">grad    </span>  June 2027 (expected)
+<span class="t-key">focus   </span>  Healthcare IT
+<span class="t-key">strength</span>  Troubleshooting
+<span class="t-prompt">$</span> systemctl status homelab
+<span class="t-ok">●</span> homelab.service - <span class="t-ok">active (running)</span><span class="cursor">▌</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-num">01</span>
+          <h2>About Me</h2>
+        </header>
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              As a kid, I always enjoyed tinkering with technology by modding systems, making servers, and
+              upgrading our own home network. Seeing my skills improve my family’s life and my own was a
+              thrilling experience. That is why I kept learning more about new technologies. I worked at
+              Best Buy for Geek Squad, and getting to work with technology and make customers’ lives easier
+              and less stressful validated why I want to keep learning about technology and IT.
+            </p>
+            <p>
+              I am now in my second year at Saskatchewan Polytechnic, finishing my Computer Systems
+              Technology diploma. My strongest skill is <strong>troubleshooting</strong>. Over the summer,
+              I did an IT internship at Parkland Ambulance and diagnosed a recurring issue with printers
+              that a user couldn’t print from. I take pride in being able to explain to users how to use
+              the technology we give them to allow them to be as efficient as possible.
+            </p>
+            <p>
+              After I finish my Computer Systems Technology diploma, I plan to specialize in
+              <strong>Healthcare IT</strong> and eventually mentor IT students of my own.
+            </p>
+          </div>
+          <aside class="about-card">
+            <h3>At a Glance</h3>
+            <ul class="facts">
+              <li><span>Location</span>Prince Albert, SK</li>
+              <li><span>Education</span>Computer Systems Technology Diploma, Sask Polytech</li>
+              <li><span>Recent role</span>Junior System Administrator, Parkland Ambulance</li>
+              <li><span>Career goal</span>Healthcare IT</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-num">02</span>
+          <h2>Skills</h2>
+        </header>
+
+        <div class="skills-grid">
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></svg>
+            </div>
+            <h3>Networking</h3>
+            <ul class="tags">
+              <li>VLANs</li><li>SMB</li><li>Firewall rules</li><li>DHCP</li><li>DNS</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="7" rx="1.5"/><rect x="3" y="14" width="18" height="7" rx="1.5"/><path d="M7 6.5h.01M7 17.5h.01"/></svg>
+            </div>
+            <h3>Systems &amp; Servers</h3>
+            <ul class="tags">
+              <li>Proxmox</li><li>Virtual machines</li><li>Active Directory</li><li>Windows Server</li><li>Microsoft Exchange</li><li>Backups</li>
+            </ul>
+          </article>
+
+          <article class="skill-card">
+            <div class="skill-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg>
+            </div>
+            <h3>Scripting &amp; Programming</h3>
+            <ul class="tags">
+              <li>PowerShell</li><li>Java</li><li>JavaScript</li><li>HTML</li><li>CSS</li><li>SQL</li><li>C#</li><li>Flutter</li>
+            </ul>
+          </article>
+        </div>
+
+        <h3 class="sub-head">Interpersonal Skills</h3>
+        <div class="soft-grid">
+          <article class="soft-card">
+            <h4>Communication</h4>
+            <ul>
+              <li>Trained senior users at Geek Squad to use their computers, phones, and tablets for email, video calls, and online banking</li>
+            </ul>
+          </article>
+          <article class="soft-card">
+            <h4>Working Under Pressure</h4>
+            <ul>
+              <li>De-escalated customers when items didn’t match the posted price by verifying the price and fixing it if it was wrong, or informing the customer of the correct price</li>
+              <li>Handled hundreds of customers at Save-On-Foods while being understaffed</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-num">03</span>
+          <h2>Experience &amp; Education</h2>
+        </header>
+
+        <ol class="timeline">
+          <li class="tl-item">
+            <div class="tl-meta">
+              <span class="tl-date">Jul 2026 – Aug 2026</span>
+              <span class="tl-place">Prince Albert, SK</span>
+            </div>
+            <div class="tl-body">
+              <h3>Junior System Administrator <span class="org">· Parkland Ambulance</span></h3>
+              <ul>
+                <li>Added monitoring capabilities for infrastructure, including UPS monitoring and security cameras</li>
+                <li>Configured VLAN isolation to separate critical systems from other network devices</li>
+                <li>Supported endpoint devices by troubleshooting email issues and access problems affecting laptops, desktops, and phones</li>
+                <li>Used <strong>PowerShell</strong> to identify and remove a phishing email from users’ inboxes in the Microsoft Exchange environment</li>
+              </ul>
+              <ul class="tags small"><li>PowerShell</li><li>Exchange</li><li>VLANs</li><li>Monitoring</li></ul>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-meta">
+              <span class="tl-date">Aug 2021 – Aug 2024</span>
+              <span class="tl-place">Prince Albert, SK</span>
+            </div>
+            <div class="tl-body">
+              <h3>Geek Squad Agent <span class="org">· Best Buy</span></h3>
+              <ul>
+                <li>Diagnosed and troubleshot technical issues, including blue-screen errors and applications that would not open</li>
+                <li>Helped customers reduce exposure to scams by explaining safer practices for suspicious emails and unknown callers</li>
+                <li>Installed televisions, managed cabling, configured streaming applications, and verified functionality with customers before completing service</li>
+              </ul>
+              <ul class="tags small"><li>Troubleshooting</li><li>Security awareness</li><li>Customer support</li></ul>
+            </div>
+          </li>
+
+          <li class="tl-item">
+            <div class="tl-meta">
+              <span class="tl-date">Feb 2019 – Aug 2021</span>
+              <span class="tl-place">Prince Albert, SK</span>
+            </div>
+            <div class="tl-body">
+              <h3>Cashier <span class="org">· Save-On-Foods</span></h3>
+              <ul>
+                <li>Processed customer transactions efficiently while maintaining accuracy in a busy grocery store environment</li>
+                <li>Assisted customers with pricing questions and resolved checkout issues while maintaining professional customer service</li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="tl-item tl-edu">
+            <div class="tl-meta">
+              <span class="tl-date">Aug 2026 – Jun 2027</span>
+              <span class="tl-place">Expected</span>
+            </div>
+            <div class="tl-body">
+              <h3>Computer Systems Technology Diploma <span class="org">· Saskatchewan Polytechnic</span></h3>
+              <p>Saskatoon, SK</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-alt" id="projects">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-num">04</span>
+          <h2>Key Projects</h2>
+        </header>
+
+        <nav class="project-jump" aria-label="Jump to project">
+          <a href="#project-homelab"><span class="pj-num">01</span> Home Media Server</a>
+          <a href="#project-gamejam"><span class="pj-num">02</span> Game Jam</a>
+          <a href="#project-ups"><span class="pj-num">03</span> UPS Monitoring</a>
+        </nav>
+
+        <!-- Project 1 -->
+        <article class="project" id="project-homelab">
+          <header class="project-head">
+            <div>
+              <p class="project-kicker">Project 01</p>
+              <h3>Home Media Server</h3>
+            </div>
+            <dl class="project-meta">
+              <div><dt>Team</dt><dd>Solo</dd></div>
+              <div><dt>Timeline</dt><dd>2022 – ongoing</dd></div>
+              <div><dt>Stack</dt><dd>Proxmox, CasaOS, Plex</dd></div>
+            </dl>
+          </header>
+
+          <div class="project-body">
+            <div class="project-writeup">
+              <h4><span class="h-icon">?</span> What was the project?</h4>
+              <p>
+                My family had a collection of physical media that we wanted to be able to watch digitally while
+                at home and while we were away. My task was to set up a server that hosts Plex with all our media
+                on it, could be accessed inside and outside the network, and could be shared with friends and family.
+              </p>
+
+              <h4><span class="h-icon">⚙</span> How did I complete it?</h4>
+              <p>
+                I researched how to set up a server and started by just having Plex on its own machine for local
+                access. As I developed my skills, I used Proxmox to host Plex because I could set up other virtual
+                machines on the same server, and CasaOS was a very simple and user-friendly graphical user interface
+                that made setup and management easy. Once I got Plex working locally, I started looking into
+                firewall rules, which control what network traffic can enter or exit the network, and port
+                forwarding rules, which allow outside traffic to connect to a specific device on my private network.
+              </p>
+              <p>
+                I secured my server by only allowing traffic from the US and Canada to enter, which greatly reduces
+                exposure to threat actors and the chances of someone compromising my server. I had some struggles
+                getting multiple servers to communicate with each other, such as hard drives on one server and all
+                the apps like Plex on another server. The way I handled this challenge was by having a friend who
+                has set up a server like this explain why the servers couldn’t communicate; the fix was enabling
+                SMB to allow the hard drives to mount onto different servers. I also watched lots of YouTube videos
+                on virtualization and network protocols.
+              </p>
+
+              <h4><span class="h-icon">★</span> Why does it matter?</h4>
+              <p>
+                My family and friends, about 10 people, use my server on a daily basis, allowing them to not have to
+                subscribe to as many streaming services and saving them money. Also, this applies to my IT career
+                because setting up, securing, and maintaining servers is a core job duty of an IT administrator. As
+                an ongoing project, I plan on upgrading my servers to newer hardware to have more capacity to run
+                other services like Nextcloud, game servers, and VPN access.
+              </p>
+            </div>
+
+            <aside class="project-side">
+              <div class="result-box">
+                <p class="result-num">~10</p>
+                <p class="result-label">family &amp; friends using it daily</p>
+              </div>
+              <h5>Skills demonstrated</h5>
+              <ul class="tags small">
+                <li>Virtualization</li><li>Firewall rules</li><li>Port forwarding</li><li>Geo-blocking</li><li>SMB</li><li>Self-hosting</li>
+              </ul>
+            </aside>
+          </div>
+
+          <div class="evidence">
+            <h4>Evidence</h4>
+            <figure class="diagram">
+              <svg viewBox="0 0 760 330" role="img" aria-labelledby="dg-title dg-desc" class="net-diagram">
+                <title id="dg-title">Home lab network diagram</title>
+                <desc id="dg-desc">Internet traffic passes through a UniFi router with geo-blocking firewall and port forwarding, then reaches a Proxmox server on a server VLAN running Plex, CasaOS, Nextcloud and WireGuard, with storage on a separate server mounted over SMB. IoT devices sit on their own isolated VLAN.</desc>
+                <defs>
+                  <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                    <path d="M0 0L10 5L0 10z" class="dg-arrowhead"/>
+                  </marker>
+                </defs>
+                <!-- internet -->
+                <g class="dg-node">
+                  <rect x="20" y="130" width="120" height="64" rx="10"/>
+                  <text x="80" y="158" class="dg-title-t">Internet</text>
+                  <text x="80" y="178" class="dg-sub">remote users</text>
+                </g>
+                <!-- router -->
+                <g class="dg-node dg-accent">
+                  <rect x="190" y="110" width="160" height="104" rx="10"/>
+                  <text x="270" y="138" class="dg-title-t">UniFi Router</text>
+                  <text x="270" y="160" class="dg-sub">Firewall: US/CA only</text>
+                  <text x="270" y="178" class="dg-sub">Port forwarding</text>
+                  <text x="270" y="196" class="dg-sub">DHCP</text>
+                </g>
+                <!-- server vlan -->
+                <rect x="400" y="20" width="340" height="200" rx="12" class="dg-zone"/>
+                <text x="416" y="42" class="dg-zone-label">SERVER VLAN</text>
+                <g class="dg-node">
+                  <rect x="416" y="56" width="180" height="148" rx="10"/>
+                  <text x="506" y="80" class="dg-title-t">Proxmox Host</text>
+                  <text x="506" y="104" class="dg-sub">VM · CasaOS + Plex</text>
+                  <text x="506" y="124" class="dg-sub">VM · Nextcloud</text>
+                  <text x="506" y="144" class="dg-sub">VM · WireGuard</text>
+                  <text x="506" y="164" class="dg-sub">Local DNS cache</text>
+                </g>
+                <g class="dg-node">
+                  <rect x="632" y="86" width="96" height="88" rx="10"/>
+                  <text x="680" y="118" class="dg-title-t">Storage</text>
+                  <text x="680" y="140" class="dg-sub">media drives</text>
+                </g>
+                <!-- iot vlan -->
+                <rect x="400" y="240" width="340" height="72" rx="12" class="dg-zone dg-zone-warn"/>
+                <text x="416" y="262" class="dg-zone-label">IOT VLAN · ISOLATED</text>
+                <text x="570" y="292" class="dg-sub" text-anchor="middle">untrusted devices, no route to servers</text>
+                <!-- links -->
+                <line x1="140" y1="162" x2="186" y2="162" class="dg-link" marker-end="url(#arrow)"/>
+                <line x1="350" y1="140" x2="412" y2="120" class="dg-link" marker-end="url(#arrow)"/>
+                <line x1="350" y1="190" x2="396" y2="262" class="dg-link dg-dashed"/>
+                <line x1="600" y1="130" x2="628" y2="130" class="dg-link" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+                <text x="614" y="118" class="dg-tiny">SMB</text>
+              </svg>
+              <figcaption>Network layout of my home lab: geo-blocked firewall at the edge, servers and IoT devices on separate VLANs, and media storage mounted over SMB.</figcaption>
+            </figure>
+
+            <div class="evidence-grid">
+              <figure class="shot"><img src="assets/projects/homelab/proxmox.png" alt="Proxmox dashboard showing my virtual machines" loading="lazy" /><figcaption>Proxmox dashboard with my virtual machines</figcaption></figure>
+              <figure class="shot"><img src="assets/projects/homelab/casaos.png" alt="CasaOS showing installed apps and services" loading="lazy" /><figcaption>CasaOS apps and services</figcaption></figure>
+              <figure class="shot"><img src="assets/projects/homelab/plex.png" alt="Plex library or dashboard showing remote streams" loading="lazy" /><figcaption>Plex library / remote streams</figcaption></figure>
+              <figure class="shot"><img src="assets/projects/homelab/firewall.png" alt="Port forwarding and firewall rules" loading="lazy" /><figcaption>Port forwarding &amp; firewall rules</figcaption></figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project" id="project-gamejam">
+          <header class="project-head">
+            <div>
+              <p class="project-kicker">Project 02</p>
+              <h3>Game Jam</h3>
+            </div>
+            <dl class="project-meta">
+              <div><dt>Team</dt><dd>Team of 5</dd></div>
+              <div><dt>Timeline</dt><dd>48 hours, 2026</dd></div>
+              <div><dt>Stack</dt><dd>Unity, Itch.io</dd></div>
+            </dl>
+          </header>
+
+          <div class="project-body">
+            <div class="project-writeup">
+              <h4><span class="h-icon">?</span> What was the project?</h4>
+              <p>
+                Our school was hosting a game jam where we had 48 hours to build and show off our game. My role
+                while building the game was to add animations and sound effects to our game to make the game feel
+                more fluid and lifelike.
+              </p>
+
+              <h4><span class="h-icon">⚙</span> How did I complete it?</h4>
+              <p>
+                We completed this by first brainstorming a game idea that would fit around the theme, which we did
+                with a 2D fighting game where players kicked with their heels. Then we started with getting player
+                movement made, just using blocks at first. Then we added assets like the map and player avatars.
+                Once we added the core functionality, I started with coding the attack, parry, and stun animations
+                by making it so that when the attack or parry key is clicked, the animation would happen. After we
+                finished the animations, we made a front page to make it enticing to play.
+              </p>
+              <p>
+                We did run into a challenge when pushing our work to GitHub: it would delete some of the progress
+                we made. Since we had a small timeframe, we didn’t fix it, but now that we know what happens when
+                we all push to main, I know we need to make separate branches for everyone and then merge into main.
+              </p>
+
+              <h4><span class="h-icon">★</span> Why does it matter?</h4>
+              <p>
+                This shows that we can come up with an idea and build it within a time frame. I was proud that our
+                team, who had never built a game before, was able to build a game around a theme in time and get an
+                honourable mention for our game out of about 45 entries. With these skills, I will be able to work
+                in a timely manner and meet deadlines as an IT administrator.
+              </p>
+            </div>
+
+            <aside class="project-side">
+              <div class="result-box">
+                <p class="result-num">Honourable<br/>Mention</p>
+                <p class="result-label">out of ~45 entries</p>
+              </div>
+              <h5>Skills demonstrated</h5>
+              <ul class="tags small">
+                <li>Teamwork</li><li>Deadlines</li><li>Unity</li><li>C#</li><li>Git</li>
+              </ul>
+              <a class="btn btn-ghost btn-sm" href="https://github.com/MaxVerstrapen-cmd/Game-Jam" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" class="ico"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.4-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 6 .4.3.8 1 .8 2v3c0 .3.2.7.8.6A12 12 0 0012 .5z"/></svg>
+                View code on GitHub
+              </a>
+              <!-- TODO: replace # with your Itch.io page URL -->
+              <a class="btn btn-ghost btn-sm" href="#" data-todo="itch" target="_blank" rel="noopener">Play on Itch.io</a>
+            </aside>
+          </div>
+
+          <div class="evidence">
+            <h4>Evidence</h4>
+            <div class="evidence-grid">
+              <figure class="shot"><img src="assets/projects/gamejam/attack.png" alt="Attack animation in the game" loading="lazy" /><figcaption>Attack animation</figcaption></figure>
+              <figure class="shot"><img src="assets/projects/gamejam/parry.png" alt="Parry animation in the game" loading="lazy" /><figcaption>Parry animation</figcaption></figure>
+              <figure class="shot"><img src="assets/projects/gamejam/stun.png" alt="Stun animation in the game" loading="lazy" /><figcaption>Stun animation</figcaption></figure>
+              <figure class="shot"><img src="assets/projects/gamejam/itch.png" alt="The game's front page on Itch.io" loading="lazy" /><figcaption>Front page on Itch.io</figcaption></figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="project" id="project-ups">
+          <header class="project-head">
+            <div>
+              <p class="project-kicker">Project 03</p>
+              <h3>UPS Monitoring</h3>
+            </div>
+            <dl class="project-meta">
+              <div><dt>Team</dt><dd>Solo</dd></div>
+              <div><dt>Timeline</dt><dd>2025 – ongoing</dd></div>
+              <div><dt>Stack</dt><dd>Raspberry Pi, NAS</dd></div>
+            </dl>
+          </header>
+
+          <div class="project-body">
+            <div class="project-writeup">
+              <h4><span class="h-icon">?</span> What was the project?</h4>
+              <p>
+                Our team had no way of knowing when the batteries in the UPS devices were installed and if the
+                batteries were dying, so I made a program that connects to each UPS device and displays, on a
+                static HTML page, the load the UPS devices are under, their uptime, and the battery install date.
+              </p>
+
+              <h4><span class="h-icon">⚙</span> How did I complete it?</h4>
+              <ol class="steps">
+                <li>I first made sure this program would work correctly, so I used a UPS device not in production to make sure I could read the battery install date, load, and uptime.</li>
+                <li>Once it was working on a non-production unit, I tested that it would work if multiple UPS devices were connected to the same Raspberry Pi, and made the static HTML page.</li>
+                <li>I had a challenge where it was hard to distinguish which desk each UPS was under, so I edited the HTML page to have one section for each desk so we can easily tell where the UPS devices are.</li>
+              </ol>
+
+              <h4><span class="h-icon">★</span> Why does it matter?</h4>
+              <p>
+                This helped the whole IT team monitor and maintain all UPS devices effectively and in a timely
+                manner. I was proud when I presented the project to the CEO; they were astounded by how this worked
+                and got excited to see other projects like this. As an ongoing project, we have it set up on one
+                desk, and the plan is to have this monitoring tool set up on all mission-critical desks so we can
+                react faster as a team.
+              </p>
+            </div>
+
+            <aside class="project-side">
+              <div class="result-box">
+                <p class="result-num">CEO</p>
+                <p class="result-label">presented to leadership</p>
+              </div>
+              <h5>Skills demonstrated</h5>
+              <ul class="tags small">
+                <li>Monitoring</li><li>Hardware</li><li>HTML</li><li>Testing</li><li>Presenting</li>
+              </ul>
+              <!-- TODO: replace # with the GitHub repo URL for this project -->
+              <a class="btn btn-ghost btn-sm" href="#" data-todo="ups-repo" target="_blank" rel="noopener">View code on GitHub</a>
+            </aside>
+          </div>
+
+          <div class="evidence">
+            <h4>Evidence</h4>
+            <div class="evidence-grid">
+              <figure class="shot"><img src="assets/projects/ups/dashboard.png" alt="UPS monitoring page with one section per desk" loading="lazy" /><figcaption>Monitoring page</figcaption></figure>
+              <figure class="shot"><img src="assets/projects/ups/logs.png" alt="Log files generated when parsing UPS data" loading="lazy" /><figcaption>Generated log files</figcaption></figure>
+              <figure class="shot"><img src="assets/projects/ups/pi.jpg" alt="Raspberry Pi with the monitoring software installed" loading="lazy" /><figcaption>Raspberry Pi running the tool</figcaption></figure>
+            </div>
+          </div>
+        </article>
+
+        <!-- Other projects -->
+        <h3 class="sub-head">More Projects</h3>
+        <div class="mini-grid">
+          <article class="mini-card">
+            <p class="mini-tag">Home Lab</p>
+            <h4>Network Segmentation &amp; Hardening</h4>
+            <ul>
+              <li>Implemented isolation so critical servers don’t talk to untrusted devices, by putting servers and IoT devices on separate VLANs</li>
+              <li>Assigned DHCP duties to my UniFi router instead of the ISP router</li>
+              <li>Ran a local DNS server to allow faster web loading by caching frequently visited sites</li>
+              <li>Configured custom firewall rules to block out known threat actors from China and Russia</li>
+            </ul>
+          </article>
+          <article class="mini-card">
+            <p class="mini-tag">Web</p>
+            <h4>Craps &amp; Blackjack</h4>
+            <p>Built browser-based craps and blackjack games using HTML, CSS, and JavaScript.</p>
+            <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+          </article>
+          <article class="mini-card">
+            <p class="mini-tag">Mobile</p>
+            <h4>Kaiser Card Game</h4>
+            <p>Developed a Kaiser card game for Android using Flutter.</p>
+            <ul class="tags small"><li>Flutter</li><li>Android</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <header class="section-head">
+          <span class="section-num">05</span>
+          <h2>Contact</h2>
+        </header>
+        <div class="contact-wrap">
+          <p class="contact-lead">
+            I’m always happy to talk about IT, home labs, or opportunities in Healthcare IT. The best way to reach me is by email.
+          </p>
+          <div class="contact-grid">
+            <a class="contact-card" href="mailto:mattyeats105080@gmail.com">
+              <svg viewBox="0 0 24 24" class="ico"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg>
+              <span class="c-label">Email</span>
+              <span class="c-value">mattyeats105080@gmail.com</span>
+            </a>
+            <a class="contact-card" href="https://github.com/MaxVerstrapen-cmd" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" class="ico filled"><path d="M12 .5a12 12 0 00-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.2-3.1-.1-.4-.5-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 016 0C17.3 4.7 18.3 5 18.3 5c.6 1.6.2 2.8.1 3.2.8.8 1.2 1.9 1.2 3.1 0 4.6-2.8 5.6-5.5 6 .4.3.8 1 .8 2v3c0 .3.2.7.8.6A12 12 0 0012 .5z"/></svg>
+              <span class="c-label">GitHub</span>
+              <span class="c-value">MaxVerstrapen-cmd</span>
+            </a>
+            <!-- TODO: replace # with your LinkedIn profile URL -->
+            <a class="contact-card" href="#" data-todo="linkedin" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" class="ico filled"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>
+              <span class="c-label">LinkedIn</span>
+              <span class="c-value">Connect with me</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> Matthew Dunphy</p>
+      <a href="#top" class="back-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
