@@ -16,7 +16,6 @@ Blur out any public IPs, hostnames, or internal details before uploading.
 
 ## Links still to fill in (search `data-todo` in index.html)
 - LinkedIn profile URL
-- Itch.io game page URL
 - UPS Monitoring GitHub repo URL
 
 ## Publishing
